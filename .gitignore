@@ -130,3 +130,5 @@ iOSInjectionProject/
 
 /.build/
 GoogleService-Info.plist
+config.bat
+node_modules
